@@ -3,8 +3,9 @@
 # Nehal Kamal
 
 **AI Engineer & Technical Project Manager**  
-Building production AI tools, multi-tenant platforms, and developer utilities under the **FETO** mindset:  
-*Fast execution · Engineered foundations · Turnkey delivery · Orchestrated workflows*
+**FETO:** Building systems that are **F**ast, **E**ngineered, **T**urnkey, and **O**rchestrated.
+
+*I build under the FETO mindset — Fast execution, Engineered foundations, Turnkey delivery, and Orchestrated workflows.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nehal%20Kamal-111113?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nehal-kamal/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-nehalkamal7-111113?style=flat-square&logo=huggingface)](https://huggingface.co/nehalkamal7)
