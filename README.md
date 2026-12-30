@@ -5,7 +5,7 @@
 **AI Engineer & Technical Project Manager**  
 **FETO:** Building systems that are **F**ast, **E**ngineered, **T**urnkey, and **O**rchestrated.
 
-*I build under the FETO mindset — Fast execution, Engineered foundations, Turnkey delivery, and Orchestrated workflows.*
+*Python-first AI Engineering · Bilingual Arabic (RTL) & English (LTR) tools built for real teams and clients.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nehal%20Kamal-111113?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nehal-kamal/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-nehalkamal7-111113?style=flat-square&logo=huggingface)](https://huggingface.co/nehalkamal7)
@@ -16,22 +16,24 @@
 
 ---
 
-### The FETO Ecosystem — One CLI, Zero-Cost Developer & PM Tools
+### The FETO Ecosystem — Python-First · Bilingual (AR / EN) Core AI & Delivery
 
-Install the unified launcher **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** (`feto`) to browse, install, update, and run every tool in the ecosystem:
+Install the unified launcher **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** (`feto`) to browse, install, update, and run all **11 tools** in the ecosystem:
 
 ```bash
 git clone https://github.com/Nehalkamal7/FETO-Hub.git && cd FETO-Hub && pip install -e .
-feto list    # Browse all 9 FETO tools
+feto list    # Browse all 11 FETO tools (Python-first, AR/EN)
 feto doctor  # Check git, python, node, cargo, ollama & pytest
 ```
 
 | Tool | What It Does | Stack | Links |
 | --- | --- | --- | --- |
-| **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** | Unified zero-dependency CLI launcher (`feto`) to install, update, open & diagnose the entire FETO suite | `Python` · `CLI` | [Code](https://github.com/Nehalkamal7/FETO-Hub) |
-| **[FETO-Spec](https://github.com/Nehalkamal7/FETO-Spec)** | Client brief / voice note (EN/AR) → PRD, User Stories, Sprint Tasks & Odoo JSON-RPC / Jira REST v3 payloads | `HTML/JS` · `Web Speech API` · `Gemini` | [Code](https://github.com/Nehalkamal7/FETO-Spec) · [Live](https://nehalkamal7.github.io/FETO-Spec/) |
-| **[FETO-Eval](https://github.com/Nehalkamal7/FETO-Eval)** | Zero-dependency LLM & RAG benchmark CLI comparing Gemini, Groq & local Ollama on latency, grounding & hallucination risk | `Python` · `CLI` · `HTML Report` | [Code](https://github.com/Nehalkamal7/FETO-Eval) |
-| **[FETO-QA](https://github.com/Nehalkamal7/FETO-QA)** | User Story → Playwright `.spec.ts`, `pytest` API scripts, QA Test Matrix CSV & Jira Bug Report Markdown | `HTML/JS` · `Playwright` · `pytest` | [Code](https://github.com/Nehalkamal7/FETO-QA) · [Live](https://nehalkamal7.github.io/FETO-QA/) |
+| **[FETO-ArabicRAG](https://github.com/Nehalkamal7/FETO-ArabicRAG)** | Bilingual (**AR RTL / EN**) hybrid RAG engine in pure Python — Arabic normalization, BM25 + TF-IDF RRF retrieval, citation grounding & local web UI | `Python` · `RAG` · `BM25` · `AR/EN` | [Code](https://github.com/Nehalkamal7/FETO-ArabicRAG) |
+| **[FETO-Guard](https://github.com/Nehalkamal7/FETO-Guard)** | Bilingual (**AR / EN**) AI safety firewall detecting prompt injections, jailbreaks, Base64 payloads, secrets & MENA/global PII (Egyptian ID/phone, Luhn cards) | `Python` · `AI Safety` · `AR/EN` | [Code](https://github.com/Nehalkamal7/FETO-Guard) |
+| **[FETO-Eval](https://github.com/Nehalkamal7/FETO-Eval)** | Zero-dependency Python LLM & **AR/EN RAG** benchmark CLI comparing Gemini, Groq & Ollama on latency, grounding, hallucination risk & cost | `Python` · `CLI` · `HTML Report` | [Code](https://github.com/Nehalkamal7/FETO-Eval) |
+| **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** | Unified zero-dependency Python CLI launcher (`feto`) to install, update, open & diagnose the entire FETO suite | `Python` · `CLI` | [Code](https://github.com/Nehalkamal7/FETO-Hub) |
+| **[FETO-Spec](https://github.com/Nehalkamal7/FETO-Spec)** | Bilingual (**AR RTL / EN**) Python CLI + web studio: voice notes → PRD, User Stories, Sprint Tasks & Odoo JSON-RPC / Jira REST v3 payloads | `Python` · `AR/EN` · `Odoo/Jira` | [Code](https://github.com/Nehalkamal7/FETO-Spec) · [Live](https://nehalkamal7.github.io/FETO-Spec/) |
+| **[FETO-QA](https://github.com/Nehalkamal7/FETO-QA)** | Bilingual (**AR RTL / EN**) Python CLI + studio: User Story → Playwright `.spec.ts`, `pytest`, QA Test Matrix CSV & Jira Bug Reports | `Python` · `AR/EN` · `Playwright` · `pytest` | [Code](https://github.com/Nehalkamal7/FETO-QA) · [Live](https://nehalkamal7.github.io/FETO-QA/) |
 
 ---
 
@@ -61,15 +63,15 @@ feto doctor  # Check git, python, node, cargo, ollama & pytest
 
 ### Core Stack
 
-- **AI & ML:** `Python` · `PyTorch` · `TensorFlow` · `OpenCV` · `Hugging Face` · `QLoRA / PEFT` · `RAG` · `Gemini` · `Groq` · `Ollama`
+- **AI & ML:** `Python` · `PyTorch` · `TensorFlow` · `OpenCV` · `Hugging Face` · `QLoRA / PEFT` · `Arabic NLP / RAG` · `AI Safety` · `Gemini` · `Groq` · `Ollama`
 - **Backend & Data:** `FastAPI` · `Flask` · `Supabase` · `PostgreSQL (RLS / Security Definer)` · `Odoo (JSON-RPC / XML-RPC)` · `Docker`
-- **Frontend & Desktop:** `Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `Tauri v2` · `RTL / Bilingual UI`
+- **Frontend & Desktop:** `Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `Tauri v2` · `RTL / Bilingual (AR/EN) UI`
 - **Delivery & CI/CD:** `GitHub Actions` · `Windows NSIS / MSI Releases` · `Technical PM` · `Workflow Orchestration`
 
 ---
 
 <div align="center">
 
-Open to collaborating on **AI Engineering**, **Developer Tools**, and **Technical Delivery** — let's connect on [LinkedIn](https://www.linkedin.com/in/nehal-kamal/).
+Open to collaborating on **Arabic/English AI Engineering**, **Python Developer Tools**, and **Technical Delivery** — let's connect on [LinkedIn](https://www.linkedin.com/in/nehal-kamal/).
 
 </div>
