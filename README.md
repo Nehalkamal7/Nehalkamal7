@@ -16,18 +16,38 @@
 
 ---
 
+### The FETO Ecosystem — One CLI, Zero-Cost Developer & PM Tools
+
+Install the unified launcher **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** (`feto`) to browse, install, update, and run every tool in the ecosystem:
+
+```bash
+git clone https://github.com/Nehalkamal7/FETO-Hub.git && cd FETO-Hub && pip install -e .
+feto list    # Browse all 9 FETO tools
+feto doctor  # Check git, python, node, cargo, ollama & pytest
+```
+
+| Tool | What It Does | Stack | Links |
+| --- | --- | --- | --- |
+| **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** | Unified zero-dependency CLI launcher (`feto`) to install, update, open & diagnose the entire FETO suite | `Python` · `CLI` | [Code](https://github.com/Nehalkamal7/FETO-Hub) |
+| **[FETO-Spec](https://github.com/Nehalkamal7/FETO-Spec)** | Client brief / voice note (EN/AR) → PRD, User Stories, Sprint Tasks & Odoo JSON-RPC / Jira REST v3 payloads | `HTML/JS` · `Web Speech API` · `Gemini` | [Code](https://github.com/Nehalkamal7/FETO-Spec) |
+| **[FETO-Eval](https://github.com/Nehalkamal7/FETO-Eval)** | Zero-dependency LLM & RAG benchmark CLI comparing Gemini, Groq & local Ollama on latency, grounding & hallucination risk | `Python` · `CLI` · `HTML Report` | [Code](https://github.com/Nehalkamal7/FETO-Eval) |
+| **[FETO-QA](https://github.com/Nehalkamal7/FETO-QA)** | User Story → Playwright `.spec.ts`, `pytest` API scripts, QA Test Matrix CSV & Jira Bug Report Markdown | `HTML/JS` · `Playwright` · `pytest` | [Code](https://github.com/Nehalkamal7/FETO-QA) |
+
+---
+
 ### Featured Projects
 
 | Project | What It Does | Stack | Links |
 | --- | --- | --- | --- |
 | **[pmfetoai](https://github.com/Nehalkamal7/PMFETO)** | Cross-platform desktop PM Command Center unifying Odoo, Jira, Notion, ClickUp, Slack, Sheets & Excel with AI Daily Briefings, RBAC & Super Admin Console | `Tauri v2` · `Next.js` · `FastAPI` · `Supabase` · `RLS` | [Code](https://github.com/Nehalkamal7/PMFETO) · [Releases](https://github.com/Nehalkamal7/PMFETO/releases) |
-| **[DevGuard AI](https://github.com/Nehalkamal7/DevGuard)** | Hybrid static + LLM code security diagnostics engine with CWE detection & fine-tuned `Qwen2.5-Coder-1.5B` QLoRA adapter | `Python` · `QLoRA` · `Gemini` · `SAST` | [Code](https://github.com/Nehalkamal7/DevGuard) · [Live Space](https://huggingface.co/spaces/nehalkamal7/DevGuard-AI) |
-| **[SchemaForge](https://github.com/Nehalkamal7/SchemaForge)** | DDL-grounded Text-to-SQL synthesizer & execution profiler with anti-pattern linting and compound index recommendations | `SQL` · `JavaScript` · `Gemini` | [Code](https://github.com/Nehalkamal7/SchemaForge) · [Live Space](https://huggingface.co/spaces/nehalkamal7/schemaforge-ai) |
-| **[DocuGraph AI](https://github.com/Nehalkamal7/docugraph)** | Interactive RAG ingestion & chunking diagnostics workbench with coherence scoring, boundary-loss detection & synthetic eval queries | `RAG` · `JavaScript` · `Gemini` | [Code](https://github.com/Nehalkamal7/docugraph) · [Live Space](https://huggingface.co/spaces/nehalkamal7/docugraph-ai) |
+| **[DevGuard AI](https://github.com/Nehalkamal7/DevGuard)** | Hybrid static + LLM code security diagnostics engine with JS/TS/PHP/Python CWE rules, demo audit mode & fine-tuned `Qwen2.5-Coder-1.5B` QLoRA adapter | `Python` · `QLoRA` · `Gemini` · `SAST` | [Code](https://github.com/Nehalkamal7/DevGuard) · [Live Space](https://huggingface.co/spaces/nehalkamal7/DevGuard-AI) |
+| **[SchemaForge](https://github.com/Nehalkamal7/SchemaForge)** | DDL-grounded Text-to-SQL synthesizer with in-browser SQLite WASM (`sql.js`) execution, local DDL saving & index recommendations | `SQL` · `sql.js` · `JavaScript` · `Gemini` | [Code](https://github.com/Nehalkamal7/SchemaForge) · [Live Space](https://huggingface.co/spaces/nehalkamal7/schemaforge-ai) |
+| **[DocuGraph AI](https://github.com/Nehalkamal7/docugraph)** | Interactive RAG ingestion & chunking workbench with visual overlap highlighting, token estimates & A/B strategy comparison | `RAG` · `JavaScript` · `Gemini` | [Code](https://github.com/Nehalkamal7/docugraph) · [Live Space](https://huggingface.co/spaces/nehalkamal7/docugraph-ai) |
 | **[Autonomex](https://github.com/Nehalkamal7/Autonomex)** | Local-first workflow automation platform engineered to run 100% offline with zero telemetry | `Python` · `Tauri` · `Docker` | [Code](https://github.com/Nehalkamal7/Autonomex) · [Live](https://autonomex.vercel.app) |
 | **[Feto-AI](https://github.com/Nehalkamal7/Feto-AI)** | Unified AI workspace for research, code, and data analysis | `Next.js 15` · `FastAPI` · `Supabase` | [Code](https://github.com/Nehalkamal7/Feto-AI) |
 | **[NexusOS](https://github.com/Nehalkamal7/Nexus-OS)** | Modular AI-powered Business OS uniting Projects, CRM, HR, Finance, Documents, Analytics & NOVA copilot | `React` · `TypeScript` · `Supabase` · `Tailwind` | [Code](https://github.com/Nehalkamal7/Nexus-OS) |
 | **[EDUvision](https://github.com/Nehalkamal7/EDUvision)** | Bilingual (EN/AR) smart school management & AI tutoring platform tailored to the Egyptian curriculum | `TypeScript` · `AI Tutor` · `Cross-Platform` | [Code](https://github.com/Nehalkamal7/EDUvision) |
+| **[FETO Games](https://github.com/Nehalkamal7/Feto-games)** | Real-time multiplayer party game hub (up to 15 players) powered by Ably & Upstash Redis | `Next.js` · `Ably` · `Upstash Redis` | [Code](https://github.com/Nehalkamal7/Feto-games) · [Live](https://feto-seven.vercel.app) |
 
 ---
 
