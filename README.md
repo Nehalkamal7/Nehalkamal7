@@ -29,9 +29,9 @@ feto doctor  # Check git, python, node, cargo, ollama & pytest
 | Tool | What It Does | Stack | Links |
 | --- | --- | --- | --- |
 | **[FETO-Hub](https://github.com/Nehalkamal7/FETO-Hub)** | Unified zero-dependency CLI launcher (`feto`) to install, update, open & diagnose the entire FETO suite | `Python` · `CLI` | [Code](https://github.com/Nehalkamal7/FETO-Hub) |
-| **[FETO-Spec](https://github.com/Nehalkamal7/FETO-Spec)** | Client brief / voice note (EN/AR) → PRD, User Stories, Sprint Tasks & Odoo JSON-RPC / Jira REST v3 payloads | `HTML/JS` · `Web Speech API` · `Gemini` | [Code](https://github.com/Nehalkamal7/FETO-Spec) |
+| **[FETO-Spec](https://github.com/Nehalkamal7/FETO-Spec)** | Client brief / voice note (EN/AR) → PRD, User Stories, Sprint Tasks & Odoo JSON-RPC / Jira REST v3 payloads | `HTML/JS` · `Web Speech API` · `Gemini` | [Code](https://github.com/Nehalkamal7/FETO-Spec) · [Live](https://nehalkamal7.github.io/FETO-Spec/) |
 | **[FETO-Eval](https://github.com/Nehalkamal7/FETO-Eval)** | Zero-dependency LLM & RAG benchmark CLI comparing Gemini, Groq & local Ollama on latency, grounding & hallucination risk | `Python` · `CLI` · `HTML Report` | [Code](https://github.com/Nehalkamal7/FETO-Eval) |
-| **[FETO-QA](https://github.com/Nehalkamal7/FETO-QA)** | User Story → Playwright `.spec.ts`, `pytest` API scripts, QA Test Matrix CSV & Jira Bug Report Markdown | `HTML/JS` · `Playwright` · `pytest` | [Code](https://github.com/Nehalkamal7/FETO-QA) |
+| **[FETO-QA](https://github.com/Nehalkamal7/FETO-QA)** | User Story → Playwright `.spec.ts`, `pytest` API scripts, QA Test Matrix CSV & Jira Bug Report Markdown | `HTML/JS` · `Playwright` · `pytest` | [Code](https://github.com/Nehalkamal7/FETO-QA) · [Live](https://nehalkamal7.github.io/FETO-QA/) |
 
 ---
 
