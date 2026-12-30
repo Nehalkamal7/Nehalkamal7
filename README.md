@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nehal%20Kamal-111113?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nehal-kamal/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-nehalkamal7-111113?style=flat-square&logo=huggingface)](https://huggingface.co/nehalkamal7)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-111113?style=flat-square&logo=vercel)](https://portfolio-nehal14.vercel.app/)
-[![Location](https://img.shields.io/badge/Egypt-Mansoura-111113?style=flat-square)]()
+[![Location](https://img.shields.io/badge/Egypt-Mansoura-111113?style=flat-square)](https://www.linkedin.com/in/nehal-kamal/)
 
 </div>
 
